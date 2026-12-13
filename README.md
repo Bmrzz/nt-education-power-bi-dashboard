@@ -2,6 +2,8 @@
 
 ![Power BI dashboard](dashboard.png)
 
+Interactive version: https://bmrzz.github.io/nt-education-power-bi-dashboard/
+
 I built this Power BI dashboard to answer a simple question: what does school education look like in the Northern Territory?
 
 I used public ACARA School Profile 2026 data, cleaned and analysed it with SQL in DB Browser for SQLite, then built the dashboard in Power BI.
